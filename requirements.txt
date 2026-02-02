@@ -1,0 +1,16 @@
+# LLM Framework
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langgraph>=0.2.0
+
+# HTTP Client
+httpx>=0.25.0
+
+# Environment & Config
+python-dotenv>=1.0.0
+
+# Console UI
+rich>=13.0.0
+
+# Async support
+asyncio

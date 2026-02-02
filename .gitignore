@@ -1,0 +1,22 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.idea/
+.vscode/
+*.log
+
+# Test result files
+test_results.txt
+validation_results.txt
+context_test_results.txt
+weird_questions_results.txt
+
+# Interview preparation files
+INTERVIEW_PREP.md
+INTERVIEW_PREP.txt
+INTERVIEW_QA_ADVANCED.txt
+TECHNICAL_OVERVIEW.md
+TECHNICAL_OVERVIEW.txt
